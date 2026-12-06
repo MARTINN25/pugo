@@ -51,4 +51,4 @@ Also: a paw cursor that turns orange over anything clickable, and a fading paw p
 
 ## Art
 
-All character images were generated for this project as one consistent pug. The hero and monk pugs were cut out from green-screen renders.
+All character images were made for this project as one consistent pug. The hero and monk pugs were cut out from green-screen renders.
